@@ -1,0 +1,84 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Movie Poster Section */
+.hero-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px 7%;
+}
+
+/* Poster Card */
+.poster-card {
+    background-color: #191919;
+    border: 1px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.poster-card:hover {
+    transform: translateY(-8px);
+    border-color: #E7B95E;
+    box-shadow: 0 5px 20px #E7B95222;
+}
+
+/* Poster Image */
+.poster {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.poster-card h2 {
+    color: #E7B95E;
+    margin: 15px 5px 10px;
+    font-size: 22px;
+}
+
+.poster-card p {
+    color: #cccccc;
+    font-size: 14px;
+    padding: 0 8px 18px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .hero-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .hero-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 20px 12px;
+    }
+
+    .poster {
+        height: 200px;
+    }
+
+    .poster-card h2 {
+        font-size: 16px;
+    }
+
+    .poster-card p {
+        font-size: 11px;
+    }
+}
